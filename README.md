@@ -5,3 +5,4 @@ Create Stairwayplots: After running StairwayPlot download the folder on your loc
 
 
 Calculate the current effective population size: In folder current_effective_population_size are two files. To calculate the contempoprary effective population size using NeEstimator execute contemporary_Ne.R to visualize the results execute create_Ne_plot.R. 
+
