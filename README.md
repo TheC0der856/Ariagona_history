@@ -4,5 +4,5 @@ Create a PCA: To run the code a vcf file is needed called all.islands.DP10.maxmi
 Create Stairwayplots: After running StairwayPlot download the folder on your local computer and insert the stairway_plot.R file in this folder. Now the code can be applied on the data.
 
 
-Calculate the current effective population size: In folder current_effective_population_size are two files. To calculate the contempoprary effective population size using NeEstimator execute contemporary_Ne.R to visualize the results execute create_Ne_plot.R. 
+Calculate the contemporary effective population size: In folder contemporary_Ne are two files. To calculate the contempoprary effective population size using NeEstimator execute contemporary_Ne.R to visualize the results execute create_Ne_plot.R. 
 
